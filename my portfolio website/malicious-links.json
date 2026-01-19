@@ -1,0 +1,4 @@
+[
+  { "link": "http://example-phishing.com", "reason": "phishing" },
+  { "link": "http://example-malware.com", "reason": "malware" }
+]
